@@ -500,5 +500,9 @@
   {
     "key": "ctrl+y",
     "command": "workbench.action.files.revert"
+  },
+  {
+    "key": "ctrl+'",
+    "command": "chatgpt.openSidebar"
   }
 ]
